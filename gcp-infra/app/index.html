@@ -1,0 +1,66 @@
+<!-- app/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My GCP App</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 48px;
+      text-align: center;
+      max-width: 500px;
+      width: 90%;
+    }
+    .badge {
+      background: #22c55e20;
+      color: #22c55e;
+      border: 1px solid #22c55e40;
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      display: inline-block;
+      margin-bottom: 24px;
+    }
+    h1 { font-size: 32px; font-weight: 700; margin-bottom: 12px; }
+    p  { color: #94a3b8; line-height: 1.6; margin-bottom: 24px; }
+    .info {
+      background: #0f172a;
+      border-radius: 10px;
+      padding: 16px;
+      font-size: 13px;
+      color: #64748b;
+      text-align: left;
+    }
+    .info span { color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">● Live on GCP</div>
+    <h1>Hello from GCP 🚀</h1>
+    <p>React app served via Nginx on a Managed Instance Group behind a Load Balancer.</p>
+    <div class="info">
+      <div>Hostname: <span id="host">loading...</span></div>
+      <div>Time: <span id="time">loading...</span></div>
+    </div>
+  </div>
+  <script>
+    document.getElementById('host').textContent = location.hostname;
+    document.getElementById('time').textContent = new Date().toLocaleString();
+  </script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Terraform — never commit these
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+
+# tfvars has project_id — dont commit
+terraform.tfvars
